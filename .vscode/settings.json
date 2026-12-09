@@ -3,5 +3,29 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
+  },
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "tailwindCSS.emmetCompletions": true,
+  "tailwindCSS.classAttributes": [
+    "class",
+    "className",
+    "style",
+    "contentContainerClassName",
+    "indicatorClassName",
+    "placeholderClassName"
+  ],
+  "tailwindCSS.experimental.classRegex": [
+    "class(?:Name)?\\s*=\\s*[\\\"'`]([^\\\"'`]*)[\\\"'`]",
+    ":\\s*[\\\"'`]([^\\\"'`]*)[\\\"'`]",
+    "(?:const|let|var)\\s+\\w+\\s*=\\s*[\\\"'`]([^\\\"'`]*)[\\\"'`]"
+  ],
+  "tailwindCSS.includeLanguages": {
+    "typescript": "javascript",
+    "typescriptreact": "javascript"
+  },
+  "files.associations": {
+    "*.css": "tailwindcss"
   }
 }
